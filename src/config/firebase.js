@@ -2,7 +2,7 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore"; // Importante añadir esto
 
 const firebaseConfig = {
-  apiKey: "AIzaSyD_1igOl8sRTwB4H51L1v_-nOiPCRgLvTM",
+  apiKey: "TU_API_KEY_AQUI",
   authDomain: "iot-ejemplo1-4346a.firebaseapp.com",
   projectId: "iot-ejemplo1-4346a",
   storageBucket: "iot-ejemplo1-4346a.firebasestorage.app",
